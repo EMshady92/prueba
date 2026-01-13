@@ -8,7 +8,7 @@
     "eject": "expo eject"
   },
   "dependencies": {
-    "expo": "~36.0.0",
+    "expo": "~48.0.0",
     "expo-linear-gradient": "^8.0.0",
     "install": "^0.13.0",
     "native-base": "^2.13.8",
